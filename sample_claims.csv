@@ -1,0 +1,5 @@
+claim_id,policy_id,claim_date,loss_date,loss_amount,cause
+CL1,P1,2022-01-10,2022-01-05,5000,Fire
+CL2,P2,2022-02-01,2022-01-20,3000,Flood
+CL3,P3,2022-03-15,2022-03-10,2000,Theft
+CL4,P4,2022-04-05,2022-04-01,1500,Water Damage

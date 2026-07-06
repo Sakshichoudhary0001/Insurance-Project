@@ -1,0 +1,5 @@
+policy_id,customer_id,issue_date,coverage_limit
+P1,C1,2020-01-01,100000
+P2,C2,2021-01-01,50000
+P3,C3,2019-06-15,75000
+P4,C4,2022-03-10,60000
